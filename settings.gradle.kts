@@ -19,6 +19,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "Canteen"
+rootProject.name = "RenGame21"
 include(":app")
- 
